@@ -4,10 +4,10 @@
 
 [![test](https://github.com/meganemura/grilling-pane/actions/workflows/test.yml/badge.svg)](https://github.com/meganemura/grilling-pane/actions/workflows/test.yml)
 
-grilling-pane は、Claude が計画に取りかかる前に、その計画について人に質問する Claude Code の plugin（mod）である。
-plugin の skill `grilling-pane:grilling` は、質問の進め方として Matt Pocock の `grilling` skill を呼び出す。
-skill は各ラウンドの質問を 1 つの block に書き、grilling-pane はその block を transcript の横の pane に描く。
-1 回の Submit で、ラウンド全体への回答を 1 ターンで送る。
+grilling-pane は、Claude が計画を実行に移す前に、その内容についてユーザーに質問するための Claude Code プラグイン（mod）である。
+プラグインのスキル `grilling-pane:grilling` は、質問の進め方として Matt Pocock の `grilling` skill を呼び出す。
+スキルが各ラウンドの質問を 1 つのブロックにまとめ、grilling-pane が会話履歴の横のペインに表示する。
+Submit を一度押すと、そのラウンドの回答を 1 ターンでまとめて送信できる。
 
 ## 見た目
 
@@ -129,7 +129,7 @@ pane はそれらの質問の選択を残し、次のラウンドはそれらの
 
 ## 質問の block
 
-plugin の skill は、各ラウンドを `grilling` というラベルの fenced block の中に書く。
+プラグインのスキル は、各ラウンドを `grilling` というラベルの fenced block の中に書く。
 
 ```grilling
 Q13: Is the loan cache per user, or one for the whole library?
